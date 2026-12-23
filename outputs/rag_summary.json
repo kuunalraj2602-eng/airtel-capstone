@@ -1,0 +1,7 @@
+{
+  "rag_recall_at_1": 0.575,
+  "rag_recall_at_3": 0.65,
+  "rag_questions_total": 40,
+  "guard_pass_rate": 1.0,
+  "guard_tests_total": 14
+}

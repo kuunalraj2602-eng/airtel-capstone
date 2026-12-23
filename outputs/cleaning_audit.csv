@@ -1,0 +1,12 @@
+table,step,rows_before,rows_after,rows_removed,reason
+subscribers,load_raw,2450,2450,0,Initial raw rows loaded
+subscribers,drop_exact_duplicates,2450,2420,30,Removed exact duplicate rows
+subscribers,dedup_latest_subscriber,2420,2400,20,Kept latest last_updated for duplicate subscriber_id
+subscribers,valid_plan_fk,2400,2388,12,Dropped missing or unknown plan_id
+subscribers,impute_tenure_months,2388,2388,0,Imputed 96 missing/out-of-range tenure_months with median
+subscribers,impute_monthly_charges,2388,2388,0,Imputed 68 missing/negative monthly_charges_inr from plan price
+subscribers,impute_support_calls,2388,2388,0,Imputed 25 missing support_calls_30d with 0
+tickets,load_raw,3582,3582,0,Initial raw tickets loaded
+tickets,dedup_ticket_id,3582,3582,0,Removed duplicate ticket_id rows
+tickets,valid_subscriber_fk,3582,3568,14,Dropped tickets for removed subscribers
+monthly_usage,valid_subscriber_fk,14400,14328,72,Filtered monthly_usage to clean subscribers

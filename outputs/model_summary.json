@@ -1,0 +1,7 @@
+{
+  "best_model": "logistic_regression",
+  "best_roc_auc": 0.8602,
+  "optimal_threshold": 0.4,
+  "min_business_cost_inr": 63000,
+  "test_size": 478
+}

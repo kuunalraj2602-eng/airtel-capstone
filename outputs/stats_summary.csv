@@ -1,0 +1,7 @@
+test_name,metric,statistic,p_value,effect_size,significant_0_05
+agent_training_paired_ttest,hours_before_vs_after,4.819,4.2e-05,0.8798,True
+support_calls_churn_welch_ttest,support_calls_30d,9.8701,0.0,0.6433,True
+resolution_hours_churn_welch_ttest,avg_resolution_hours,0.1798,0.857374,0.0112,False
+contract_vs_churn_chi2,contract_type,111.0137,0.0,0.2156,True
+autopay_vs_churn_chi2,autopay,14.8147,0.000119,0.0788,True
+usage_change_churn_spearman,usage_change_pct,-0.2665,0.0,-0.2665,True

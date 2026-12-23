@@ -1,0 +1,11 @@
+pandas
+numpy
+scipy
+scikit-learn
+imbalanced-learn
+duckdb
+matplotlib
+seaborn
+streamlit
+pytest
+requests

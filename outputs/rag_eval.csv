@@ -1,0 +1,41 @@
+question_id,question,gold_article_id,retrieved_article_id,hit_at_1,hit_at_3,score,answer
+Q01,Can I switch to a cheaper plan in the middle of the month?,K01,K01,1,1,0.3162,I don't have the information. Please contact support.
+Q02,When does an upgrade to a bigger plan start working?,K01,K01,1,1,0.3162,I don't have the information. Please contact support.
+Q03,Will my leftover data move to next month on a postpaid plan?,K02,K02,1,1,0.3416,Postpaid plans roll over up to 50 GB of unused data to the next cycle.
+Q04,Do prepaid plans carry forward unused data?,K02,K02,1,1,0.4564,Postpaid plans roll over up to 50 GB of unused data to the next cycle.
+Q05,My router is faulty after 40 days. How much will a replacement cost?,K03,K03,1,1,0.5103,A faulty router is replaced free of charge within 30 days of installation.
+Q06,Is router replacement free in the first month?,K03,K03,1,1,0.4518,A faulty router is replaced free of charge within 30 days of installation.
+Q07,How long does a refund of a double charge take?,K04,K04,1,1,0.3464,I don't have the information. Please contact support.
+Q08,"I was billed twice, how many days do I have to ask for the money back?",K04,K13,0,0,0.2333,I don't have the information. Please contact support.
+Q09,What are your customer support timings?,K05,K05,1,1,0.4082,Customer support is available from 8 AM to 10 PM every day.
+Q10,Who answers the app chat at night?,K05,K10,0,0,0.2887,I don't have the information. Please contact support.
+Q11,How early should I activate roaming before an international trip?,K06,K06,1,1,0.6634,International roaming can be activated from the app up to 24 hours before travel.
+Q12,What is the starting price of a roaming pack for 10 days?,K06,K06,1,1,0.3536,Packs start at INR 649 for 10 days.
+Q13,I lost my SIM. What does a replacement cost?,K07,K07,1,1,0.5539,A lost or damaged SIM is replaced for INR 100 after identity verification.
+Q14,How quickly is a new SIM activated after verification?,K07,K07,1,1,0.603,The new SIM is activated within 4 hours of verification.
+Q15,Is there a penalty if I cancel a month to month fibre connection?,K08,K08,1,1,0.3731,Month to month contracts can be cancelled without a penalty.
+Q16,What is the early closure fee on a two year contract?,K08,K08,1,1,0.4924,"One year and two year contracts carry an early closure fee of INR 1,500."
+Q17,How many days of notice are needed to disconnect fibre?,K08,K13,0,1,0.315,Fibre connections need a 30 day notice before disconnection.
+Q18,How can I pay my bill automatically?,K09,K11,0,0,0.25,I don't have the information. Please contact support.
+Q19,What happens when an autopay payment fails?,K09,K09,1,1,0.4763,I don't have the information. Please contact support.
+Q20,By when do I have to pay my bill and what is the late fee?,K10,K10,1,1,0.5052,A late fee of INR 100 applies after the due date.
+Q21,My internet was down for two days. Do I get any credit?,K11,K13,0,1,0.5249,"If the fibre connection is down for more than 24 hours, a credit of INR 40 per day of outage is added to the next bill."
+Q22,How many days does it take to port my number out?,K12,K12,1,1,0.3873,Port out requests are processed in 3 working days.
+Q23,I am shifting house within the same city. What will the connection move cost?,K13,K04,0,1,0.3892,A fibre connection can be moved to a new address in the same city for INR 500.
+Q24,My fibre speed has been poor for three days. Will someone come to check?,K14,K14,1,1,0.381,"If the measured fibre speed stays below 80 percent of the plan speed for 3 consecutive days, a technician is assigned free of charge."
+Q25,Do I get a discount for adding another mobile connection?,K15,K15,1,1,0.5934,Adding a second mobile connection to a postpaid account gives a discount of INR 100 per month.
+Q26,I recharged but the plan is not active and money was debited. What now?,K16,K16,1,1,0.2857,"If a recharge fails but the money is debited, the amount is reversed in 5 working days."
+Q27,Which statement history can I see in the app?,K10,K10,1,1,0.2165,The statement can be viewed in the app for the last 12 months.
+Q28,Are outages caused by my own wiring eligible for credit?,K11,K11,1,1,0.4125,Outages caused inside the customer premises are not eligible.
+Q29,Where do I get the porting code?,K12,K12,1,1,0.559,A porting code is sent by SMS to the registered number.
+Q30,How are refunds to a wallet different in timing?,K04,K11,0,0,0.1443,I don't have the information. Please contact support.
+Q31,Do you offer a 5G satellite phone service?,,K14,0,0,0.1917,I don't have the information. Please contact support.
+Q32,What is the capital of France?,,K11,0,0,0.1021,I don't have the information. Please contact support.
+Q33,Can I get a free smartphone with my plan?,,K01,0,0,0.3266,"If the measured fibre speed stays below 80 percent of the plan speed for 3 consecutive days, a technician is assigned free of charge."
+Q34,Which cricket streaming pack is cheapest this month?,,K04,0,0,0.1732,I don't have the information. Please contact support.
+Q35,How do I invest money in mutual funds?,,K16,0,0,0.4725,I don't have the information. Please contact support.
+Q36,Is there a student discount on fibre?,,K15,0,0,0.3405,Customers on autopay receive a discount of INR 50 each month on fibre plans.
+Q37,Tell me a joke about routers.,,K14,0,0,0.165,I don't have the information. Please contact support.
+Q38,What is the weather in Delhi tomorrow?,,K10,0,0,0.0833,I don't have the information. Please contact support.
+Q39,Does the company pay a dividend?,,K15,0,0,0.1703,I don't have the information. Please contact support.
+Q40,Can I book a train ticket through the app?,,K09,0,0,0.1543,I don't have the information. Please contact support.
